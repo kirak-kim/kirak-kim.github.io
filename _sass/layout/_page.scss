@@ -107,6 +107,56 @@
   }
 }
 
+.homepage-section,
+.publication-section {
+  margin: 1.5em 0;
+
+  > summary {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6em;
+    padding: 0.5em 0;
+    border-bottom: 1px solid var(--global-border-color);
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::before {
+      content: "";
+      flex: 0 0 0.4em;
+      width: 0.4em;
+      height: 0.4em;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: rotate(-45deg);
+    }
+
+    &:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 4px;
+    }
+
+    h2, h3 {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      font-size: $type-size-4;
+      line-height: 1.4;
+    }
+  }
+
+  &[open] > summary {
+    margin-bottom: 1em;
+
+    &::before {
+      transform: translateY(-0.15em) rotate(45deg);
+    }
+  }
+}
+
 .page__hero {
   position: relative;
   margin-bottom: 2em;

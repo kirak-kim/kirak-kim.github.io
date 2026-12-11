@@ -1,7 +1,7 @@
 ---
 title: "Digital Indirect Communication Tool 'To Sea To Write'"
 collection: publications
-category: demos
+category: domestic
 permalink: /publication/2023-toseatowrite-demo
 date: 2023-01-01
 venue: "HCI KOREA 2023 Creative Awards"

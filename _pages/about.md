@@ -11,10 +11,11 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm intere
 
 ---
 
-## Publications
-{: #publications }
+<details class="homepage-section" open>
+<summary><h2 id="publications">Publications</h2></summary>
 
-### International Conferences
+<details class="publication-section" open>
+<summary><h3 id="international-conferences">International Conferences</h3></summary>
 
 {% assign cat_posts = site.publications | where: "category", "international" | sort: "date" | reverse %}
 {% for post in cat_posts %}
@@ -24,8 +25,10 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm intere
   <div style="font-size:0.85em; color:#888; margin-top:0.1em;">{{ post.venue }}</div>
 </div>
 {% endfor %}
+</details>
 
-### Posters, Demos, and Workshop Papers
+<details class="publication-section" open>
+<summary><h3 id="posters-demos-and-workshop-papers">Posters, Demos, and Workshop Papers</h3></summary>
 
 {% assign cat_posts = site.publications | where: "category", "demos" | sort: "date" | reverse %}
 {% for post in cat_posts %}
@@ -35,8 +38,10 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm intere
   <div style="font-size:0.85em; color:#888; margin-top:0.1em;">{{ post.venue }}</div>
 </div>
 {% endfor %}
+</details>
 
-### Domestic (Korean)
+<details class="publication-section" open>
+<summary><h3 id="domestic-korean">Domestic (Korean)</h3></summary>
 
 {% assign cat_posts = site.publications | where: "category", "domestic" | sort: "date" | reverse %}
 {% for post in cat_posts %}
@@ -46,11 +51,13 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm intere
   <div style="font-size:0.85em; color:#888; margin-top:0.1em;">{{ post.venue }}</div>
 </div>
 {% endfor %}
+</details>
+</details>
 
 ---
 
-## Art Projects
-{: #art-projects }
+<details class="homepage-section" open>
+<summary><h2 id="art-projects">Art Projects</h2></summary>
 
 {% assign art = site.portfolio | sort: "date" | reverse %}
 {% for post in art %}
@@ -60,3 +67,4 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm intere
   <div style="font-size:0.85em; color:#888; margin-top:0.1em;">{% if post.venue and post.venue != "" %}{{ post.venue }} · {% endif %}{{ post.date | date: "%b %Y" }}</div>
 </div>
 {% endfor %}
+</details>

@@ -1,7 +1,7 @@
 ---
 title: "Ddancing Ppongsa: XR Collaborative Dance Game"
 collection: publications
-category: demos
+category: domestic
 permalink: /publication/2024-dancingpongsa
 date: 2024-01-01
 venue: "HCI KOREA 2024 Creative Awards"
