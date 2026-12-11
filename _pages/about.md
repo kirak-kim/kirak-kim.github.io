@@ -11,11 +11,13 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm intere
 
 ---
 
-<section class="selected-publications" aria-labelledby="selected-publications">
-<h2 id="selected-publications" class="homepage-section-title">Selected Publications</h2>
+<details class="homepage-section selected-publications" open>
+<summary><h2 id="selected-publications" class="homepage-section-title">Selected Publications</h2><span class="section-toggle-icon" aria-hidden="true"></span></summary>
 {% assign selected_posts = site.publications | where: "selected", true | sort: "date" | reverse %}
-{% include publication-list.html posts=selected_posts selected=true year_level=3 title_level=4 %}
-</section>
+{% for selected_post in selected_posts %}
+{% include publication-item.html post=selected_post selected=true title_level=3 %}
+{% endfor %}
+</details>
 
 <details class="homepage-section" open>
 <summary><h2 id="publications" class="homepage-section-title">Publications</h2><span class="section-toggle-icon" aria-hidden="true"></span></summary>

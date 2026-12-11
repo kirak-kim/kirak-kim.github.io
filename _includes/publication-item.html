@@ -1,6 +1,6 @@
 <article class="publication-item{% if include.selected %} publication-item--selected{% endif %}">
 {% if include.selected and include.post.teaser %}
-<img class="publication-item__image" src="{{ include.post.teaser | relative_url }}" alt="{{ include.post.teaser_alt | escape }}" loading="lazy" decoding="async" width="180" height="115">
+<img class="publication-item__image{% if include.post.teaser_fit == 'cover' %} publication-item__image--cover{% endif %}" src="{{ include.post.teaser | relative_url }}" alt="{{ include.post.teaser_alt | escape }}" loading="lazy" decoding="async" width="180" height="115">
 {% endif %}
 <div class="publication-item__body">
 <h{{ include.title_level }} class="publication-item__title">{{ include.post.title }}</h{{ include.title_level }}>
@@ -8,6 +8,9 @@
 <div class="publication-item__venue">{{ include.post.venue }}</div>
 {% if include.post.paperurl %}
 <div class="publication-item__links"><a href="{{ include.post.paperurl }}" target="_blank" rel="noopener noreferrer">Paper<span class="sr-only">: {{ include.post.title }}</span></a></div>
+{% endif %}
+{% if include.post.note %}
+<div class="publication-item__note">{{ include.post.note | escape }}</div>
 {% endif %}
 </div>
 </article>

@@ -61,7 +61,8 @@ function updateNav() {
   // update masthead height and the body/sidebar top padding
   var mastheadHeight = $('.masthead').height();
   $('body').css('padding-top', mastheadHeight + 'px');
-  if ($(".author__urls-wrapper button").is(":visible")) {
+  // The homepage's sticky sidebar already sits below the masthead in the grid.
+  if ($(".author__urls-wrapper button").is(":visible") || $(".sidebar").closest(".homepage-layout").length) {
     $(".sidebar").css("padding-top", "");
   } else {
     $(".sidebar").css("padding-top", mastheadHeight + "px");

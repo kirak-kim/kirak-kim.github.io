@@ -43,6 +43,10 @@
 .page__content {
   .selected-publications {
     margin: 32px 0 40px;
+
+    > .publication-item:first-of-type {
+      margin-top: 20px;
+    }
   }
 
   .publication-year + .publication-year {
@@ -88,6 +92,11 @@
     border-radius: 6px;
   }
 
+  .publication-item__image--cover {
+    object-fit: cover;
+    object-position: center;
+  }
+
   .publication-item__body {
     min-width: 0;
   }
@@ -112,7 +121,8 @@
     line-height: 1.5;
   }
 
-  .publication-item__venue {
+  .publication-item__venue,
+  .publication-item__note {
     color: #70757a;
     font-size: 14px;
     line-height: 1.5;
@@ -143,6 +153,7 @@
   }
 }
 
-html[data-theme="dark"] .publication-item__venue {
+html[data-theme="dark"] .publication-item__venue,
+html[data-theme="dark"] .publication-item__note {
   color: #a8adb3;
 }
