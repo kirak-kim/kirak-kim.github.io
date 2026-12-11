@@ -42,8 +42,6 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm intere
 
 </details>
 
----
-
 <details class="homepage-section" open>
 <summary><h2 id="art-projects" class="homepage-section-title">Art Projects</h2><span class="section-toggle-icon" aria-hidden="true"></span></summary>
 
