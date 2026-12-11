@@ -11,47 +11,33 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm intere
 
 ---
 
+<section class="selected-publications" aria-labelledby="selected-publications">
+<h2 id="selected-publications" class="homepage-section-title">Selected Publications</h2>
+{% assign selected_posts = site.publications | where: "selected", true | sort: "date" | reverse %}
+{% include publication-list.html posts=selected_posts selected=true year_level=3 title_level=4 %}
+</section>
+
 <details class="homepage-section" open>
 <summary><h2 id="publications" class="homepage-section-title">Publications</h2><span class="section-toggle-icon" aria-hidden="true"></span></summary>
 
 <details class="publication-section" open>
 <summary><h3 id="international-conferences">International Conferences</h3><span class="section-toggle-icon" aria-hidden="true"></span></summary>
-
 {% assign cat_posts = site.publications | where: "category", "international" | sort: "date" | reverse %}
-{% for post in cat_posts %}
-<div style="margin-bottom: 1.2em;">
-  <div><strong>{{ post.title }}</strong>{% if post.paperurl %} <a href="{{ post.paperurl }}" target="_blank" rel="noopener noreferrer" style="font-size:0.85em;">[Link]</a>{% endif %}</div>
-  <div style="font-size:0.85em; margin-top:0.15em;">{{ post.authors }}</div>
-  <div style="font-size:0.85em; color:#888; margin-top:0.1em;">{{ post.venue }}</div>
-</div>
-{% endfor %}
+{% include publication-list.html posts=cat_posts selected=false year_level=4 title_level=5 %}
 </details>
 
 <details class="publication-section" open>
 <summary><h3 id="posters-demos-and-workshop-papers">Posters, Demos, and Workshop Papers</h3><span class="section-toggle-icon" aria-hidden="true"></span></summary>
-
 {% assign cat_posts = site.publications | where: "category", "demos" | sort: "date" | reverse %}
-{% for post in cat_posts %}
-<div style="margin-bottom: 1.2em;">
-  <div><strong>{{ post.title }}</strong>{% if post.paperurl %} <a href="{{ post.paperurl }}" target="_blank" rel="noopener noreferrer" style="font-size:0.85em;">[Link]</a>{% endif %}</div>
-  <div style="font-size:0.85em; margin-top:0.15em;">{{ post.authors }}</div>
-  <div style="font-size:0.85em; color:#888; margin-top:0.1em;">{{ post.venue }}</div>
-</div>
-{% endfor %}
+{% include publication-list.html posts=cat_posts selected=false year_level=4 title_level=5 %}
 </details>
 
 <details class="publication-section" open>
 <summary><h3 id="domestic-korean">Domestic (Korean)</h3><span class="section-toggle-icon" aria-hidden="true"></span></summary>
-
 {% assign cat_posts = site.publications | where: "category", "domestic" | sort: "date" | reverse %}
-{% for post in cat_posts %}
-<div style="margin-bottom: 1.2em;">
-  <div><strong>{{ post.title }}</strong>{% if post.paperurl %} <a href="{{ post.paperurl }}" target="_blank" rel="noopener noreferrer" style="font-size:0.85em;">[Link]</a>{% endif %}</div>
-  <div style="font-size:0.85em; margin-top:0.15em;">{{ post.authors }}</div>
-  <div style="font-size:0.85em; color:#888; margin-top:0.1em;">{{ post.venue }}</div>
-</div>
-{% endfor %}
+{% include publication-list.html posts=cat_posts selected=false year_level=4 title_level=5 %}
 </details>
+
 </details>
 
 ---

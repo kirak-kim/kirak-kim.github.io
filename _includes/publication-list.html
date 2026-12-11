@@ -1,0 +1,12 @@
+{% assign previous_year = "" %}
+{% for publication in include.posts %}
+{% assign publication_year = publication.date | date: "%Y" %}
+{% if publication_year != previous_year %}
+{% unless forloop.first %}</div>{% endunless %}
+<div class="publication-year">
+<h{{ include.year_level }} class="publication-year__title">{{ publication_year }}</h{{ include.year_level }}>
+{% assign previous_year = publication_year %}
+{% endif %}
+{% include publication-item.html post=publication selected=include.selected title_level=include.title_level %}
+{% if forloop.last %}</div>{% endif %}
+{% endfor %}
