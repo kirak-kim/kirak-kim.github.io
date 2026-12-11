@@ -11,7 +11,8 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm curren
 
 ---
 
-<h2 id="publications" class="homepage-section-title">Publications</h2>
+<details class="homepage-section" open>
+<summary><h2 id="publications" class="homepage-section-title">Publications</h2><span class="section-toggle-icon" aria-hidden="true"></span></summary>
 
 <details class="publication-section" open>
 <summary><h3 id="international-conferences">International Conferences</h3><span class="section-toggle-icon" aria-hidden="true"></span></summary>
@@ -51,10 +52,12 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm curren
 </div>
 {% endfor %}
 </details>
+</details>
 
 ---
 
-<h2 id="art-projects" class="homepage-section-title">Art Projects</h2>
+<details class="homepage-section" open>
+<summary><h2 id="art-projects" class="homepage-section-title">Art Projects</h2><span class="section-toggle-icon" aria-hidden="true"></span></summary>
 
 {% assign art = site.portfolio | sort: "date" | reverse %}
 {% for post in art %}
@@ -64,3 +67,4 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm curren
   <div style="font-size:0.85em; color:#888; margin-top:0.1em;">{% if post.venue and post.venue != "" %}{{ post.venue }} · {% endif %}{{ post.date | date: "%b %Y" }}</div>
 </div>
 {% endfor %}
+</details>
