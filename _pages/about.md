@@ -7,15 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm interested in creating immersive audio experiences in virtual spaces. My research explores virtual environments, artificial intelligence, and spatial audio, with a recent focus on text-to-RIR generation using pretrained audio generative models.
+Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm currently a research intern at the National Institute of Informatics in Tokyo, Japan, under the supervision of [Prof. Shoichi Koyama](https://www.ap.nii.ac.jp/). I'm interested in creating immersive audio experiences in virtual spaces. My research explores virtual environments, artificial intelligence, and spatial audio, with a recent focus on text-to-RIR generation using pretrained audio generative models.
 
 ---
 
-<details class="homepage-section" open>
-<summary><h2 id="publications">Publications</h2></summary>
+<h2 id="publications" class="homepage-section-title">Publications</h2>
 
 <details class="publication-section" open>
-<summary><h3 id="international-conferences">International Conferences</h3></summary>
+<summary><h3 id="international-conferences">International Conferences</h3><span class="section-toggle-icon" aria-hidden="true"></span></summary>
 
 {% assign cat_posts = site.publications | where: "category", "international" | sort: "date" | reverse %}
 {% for post in cat_posts %}
@@ -28,7 +27,7 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm intere
 </details>
 
 <details class="publication-section" open>
-<summary><h3 id="posters-demos-and-workshop-papers">Posters, Demos, and Workshop Papers</h3></summary>
+<summary><h3 id="posters-demos-and-workshop-papers">Posters, Demos, and Workshop Papers</h3><span class="section-toggle-icon" aria-hidden="true"></span></summary>
 
 {% assign cat_posts = site.publications | where: "category", "demos" | sort: "date" | reverse %}
 {% for post in cat_posts %}
@@ -41,7 +40,7 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm intere
 </details>
 
 <details class="publication-section" open>
-<summary><h3 id="domestic-korean">Domestic (Korean)</h3></summary>
+<summary><h3 id="domestic-korean">Domestic (Korean)</h3><span class="section-toggle-icon" aria-hidden="true"></span></summary>
 
 {% assign cat_posts = site.publications | where: "category", "domestic" | sort: "date" | reverse %}
 {% for post in cat_posts %}
@@ -52,12 +51,10 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm intere
 </div>
 {% endfor %}
 </details>
-</details>
 
 ---
 
-<details class="homepage-section" open>
-<summary><h2 id="art-projects">Art Projects</h2></summary>
+<h2 id="art-projects" class="homepage-section-title">Art Projects</h2>
 
 {% assign art = site.portfolio | sort: "date" | reverse %}
 {% for post in art %}
@@ -67,4 +64,3 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm intere
   <div style="font-size:0.85em; color:#888; margin-top:0.1em;">{% if post.venue and post.venue != "" %}{{ post.venue }} · {% endif %}{{ post.date | date: "%b %Y" }}</div>
 </div>
 {% endfor %}
-</details>
