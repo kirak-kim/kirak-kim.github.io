@@ -2,6 +2,10 @@
 #main.homepage-layout {
   max-width: 1280px;
 
+  .page__content > p:first-child {
+    font-size: 0.9em;
+  }
+
   > .page {
     width: 100%;
     max-width: 960px;
