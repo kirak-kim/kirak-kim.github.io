@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm currently a research intern at the National Institute of Informatics in Tokyo, Japan, under the supervision of [Prof. Shoichi Koyama](https://www.ap.nii.ac.jp/). I'm interested in creating immersive audio experiences in virtual spaces. My research explores virtual environments, artificial intelligence, and spatial audio, with a recent focus on text-to-RIR generation using pretrained audio generative models.
+Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm interested in creating immersive audio experiences in virtual spaces. My research explores virtual environments, artificial intelligence, and spatial audio, with a recent focus on text-to-RIR generation using pretrained audio generative models. I'm currently a research intern at the National Institute of Informatics in Tokyo, under the supervision of [Prof. Shoichi Koyama](https://www.ap.nii.ac.jp/).
 
 ---
 
