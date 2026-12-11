@@ -108,7 +108,8 @@
 }
 
 .page__content .homepage-section-title {
-  font-size: $type-size-4;
+  font-size: 28px;
+  font-weight: 700;
 }
 
 .homepage-section,
@@ -156,7 +157,8 @@
       margin: 0;
       padding: 0;
       border: 0;
-      font-size: $type-size-5;
+      font-size: 21px;
+      font-weight: 600;
       line-height: 1.4;
     }
   }
