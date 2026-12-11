@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "Kirak Kim"
+show_title: false
 author_profile: true
 redirect_from:
   - /about/

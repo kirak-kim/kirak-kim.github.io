@@ -21,3 +21,6 @@ package-lock.json
 
 # Ignore files created by MacOS
 .DS_Store
+
+# Keep the original personal photograph out of the website repository.
+/20260617_151915_Original.JPG
