@@ -1,0 +1,20 @@
+{% assign projects = site.portfolio | sort: "date" | reverse %}
+{% for project in projects %}
+{% assign project_year = project.date | date: "%Y" %}
+{% if forloop.first or project_year != previous_project_year %}
+<h{{ include.year_level }} class="publication-year__title">{{ project_year }}</h{{ include.year_level }}>
+{% assign previous_project_year = project_year %}
+{% endif %}
+<article class="publication-item">
+<div class="publication-item__body">
+<h{{ include.title_level }} class="publication-item__title">{{ project.title | escape }}</h{{ include.title_level }}>
+{% if project.role and project.role != "" %}
+<div class="publication-item__authors">{{ project.role | escape }}</div>
+{% endif %}
+<div class="publication-item__venue">{% if project.venue and project.venue != "" %}{{ project.venue | escape }} · {% endif %}{{ project.date | date: "%b %Y" }}</div>
+{% if project.external_url and project.external_url != "" %}
+<div class="publication-item__links"><a href="{{ project.external_url | escape }}" target="_blank" rel="noopener noreferrer">Project Link<span class="sr-only">: {{ project.title | escape }}</span></a></div>
+{% endif %}
+</div>
+</article>
+{% endfor %}

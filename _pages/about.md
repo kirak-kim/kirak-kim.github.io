@@ -44,14 +44,6 @@ Hi! I'm a Ph.D. student at [AIRIS Lab](https://airislab.kaist.ac.kr). I'm intere
 </details>
 
 <details class="homepage-section" open>
-<summary><h2 id="art-projects" class="homepage-section-title">Art Projects</h2><span class="section-toggle-icon" aria-hidden="true"></span></summary>
-
-{% assign art = site.portfolio | sort: "date" | reverse %}
-{% for post in art %}
-<div style="margin-bottom: 1.2em;">
-  <div><strong>{% if post.external_url %}<a href="{{ post.external_url }}" target="_blank" rel="noopener noreferrer">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</strong></div>
-  {% if post.role and post.role != "" %}<div style="font-size:0.85em; margin-top:0.15em;">{{ post.role }}</div>{% endif %}
-  <div style="font-size:0.85em; color:#888; margin-top:0.1em;">{% if post.venue and post.venue != "" %}{{ post.venue }} · {% endif %}{{ post.date | date: "%b %Y" }}</div>
-</div>
-{% endfor %}
+<summary><h2 id="art-projects" class="homepage-section-title">Art/Music Projects</h2><span class="section-toggle-icon" aria-hidden="true"></span></summary>
+{% include project-list.html year_level=3 title_level=4 %}
 </details>
