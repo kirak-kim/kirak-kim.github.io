@@ -13,7 +13,7 @@
 {% endif %}
 <div class="publication-item__venue">{% if project.venue and project.venue != "" %}{{ project.venue | escape }} · {% endif %}{{ project.date | date: "%b %Y" }}</div>
 {% if project.external_url and project.external_url != "" %}
-<div class="publication-item__links"><a href="{{ project.external_url | escape }}" target="_blank" rel="noopener noreferrer">Project Link<span class="sr-only">: {{ project.title | escape }}</span></a></div>
+<div class="publication-item__links"><a href="{{ project.external_url | escape }}" target="_blank" rel="noopener noreferrer">Link<span class="sr-only">: {{ project.title | escape }}</span></a></div>
 {% endif %}
 </div>
 </article>
